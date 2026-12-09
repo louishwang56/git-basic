@@ -4,7 +4,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=230&section=header&text=LOUIS%20HWANG&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=58&descSize=15" width="100%"/>
 
 # 👋 안녕하세요, 황성현입니다!
-로컬 컴퓨터에서 추가한 내용입니다. 재수정
+GitHub 웹에서 추가한 내용입니다.
+로컬 컴퓨터에서 추가한 내용입니다.
 ### AI 기술로 사람과 일자리를 연결하다
 
 AI 기술을 활용한 인력시장의 혁신과  
