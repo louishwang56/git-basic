@@ -120,13 +120,7 @@ AI 기반 자동화 프로그램 개발을 목표로 합니다.
 
 </div>
 
-## 📈 Contribution Graph | 활동 그래프
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=louishwang56&theme=github-dark&hide_border=true&area=true" width="100%"/>
-
-</div>
 
 ---
 
